@@ -1,0 +1,14 @@
+{
+  "level": "Q4_K_M",
+  "id": "liquidai_test_110",
+  "language": "en",
+  "field_diffs": [
+    {
+      "field": "issuing_authority",
+      "baseline": null,
+      "candidate": "Ravondale Civil Works Pty Ltd"
+    }
+  ],
+  "baseline_pred": "{\"notice_number\":\"PN-25-061784\",\"license_plate\":\"QNT 742\",\"issue_date\":\"2025-06-21\",\"issue_time\":null,\"location\":\"Disabled Bay 4, 86 Wrenlow Lane, Southport QLD 4211\",\"violation\":\"Parked in a disabled parking bay without a valid disability access permit\",\"fine_amount\":286,\"reduced_amount\":143,\"currency\":\"AUD\",\"payment_deadline\":\"2025-07-19\",\"issuing_authority\":null}",
+  "candidate_pred": "{\"notice_number\":\"PN-25-061784\",\"license_plate\":\"QNT 742\",\"issue_date\":\"2025-06-21\",\"issue_time\":null,\"location\":\"Disabled Bay 4, 86 Wrenlow Lane, Southport QLD 4211\",\"violation\":\"Parked in a disabled parking bay without a valid disability access permit\",\"fine_amount\":286,\"reduced_amount\":143,\"currency\":\"AUD\",\"payment_deadline\":\"2025-07-19\",\"issuing_authority\":\"Ravondale Civil Works Pty Ltd\"}"
+}

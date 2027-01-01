@@ -1,0 +1,1006 @@
+{
+  "smoke_ids": [
+    "liquidai_test_1",
+    "liquidai_test_49",
+    "syn_00591",
+    "syn_01179",
+    "syn_00205",
+    "syn_00723"
+  ],
+  "smoke_per_level": {
+    "BF16": {
+      "liquidai_test_1": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "liquidai_test_49": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00591": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_01179": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00205": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00723": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      }
+    },
+    "Q8_0": {
+      "liquidai_test_1": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "liquidai_test_49": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00591": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_01179": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00205": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00723": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      }
+    },
+    "Q6_K": {
+      "liquidai_test_1": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "liquidai_test_49": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00591": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_01179": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00205": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00723": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      }
+    },
+    "Q5_K_M": {
+      "liquidai_test_1": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "liquidai_test_49": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00591": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_01179": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00205": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00723": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      }
+    },
+    "Q4_K_M": {
+      "liquidai_test_1": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "liquidai_test_49": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00591": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": false
+      },
+      "syn_01179": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00205": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00723": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      }
+    },
+    "Q3_K_M": {
+      "liquidai_test_1": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "liquidai_test_49": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00591": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": false
+      },
+      "syn_01179": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00205": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": true
+      },
+      "syn_00723": {
+        "json_ok": true,
+        "schema_ok": true,
+        "exact_ok": false
+      }
+    },
+    "Q2_K": {
+      "liquidai_test_1": {
+        "json_ok": true,
+        "schema_ok": false,
+        "exact_ok": false
+      },
+      "liquidai_test_49": {
+        "json_ok": true,
+        "schema_ok": false,
+        "exact_ok": false
+      },
+      "syn_00591": {
+        "json_ok": false,
+        "schema_ok": false,
+        "exact_ok": false
+      },
+      "syn_01179": {
+        "json_ok": false,
+        "schema_ok": false,
+        "exact_ok": false
+      },
+      "syn_00205": {
+        "json_ok": false,
+        "schema_ok": false,
+        "exact_ok": false
+      },
+      "syn_00723": {
+        "json_ok": false,
+        "schema_ok": false,
+        "exact_ok": false
+      }
+    }
+  },
+  "slices": {
+    "BF16": {
+      "overall": {
+        "count": 574,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.9913,
+        "exact_match_rate": 0.6847,
+        "field_f1": 0.9457
+      },
+      "liquidai_en": {
+        "count": 402,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.99,
+        "exact_match_rate": 0.7836,
+        "field_f1": 0.9753
+      },
+      "liquidai_ar": {
+        "count": 41,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.6341,
+        "field_f1": 0.9357
+      },
+      "synthetic_ar": {
+        "count": 70,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.4286,
+        "field_f1": 0.9077
+      },
+      "synthetic_mixed": {
+        "count": 34,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.9706,
+        "exact_match_rate": 0.2647,
+        "field_f1": 0.8558
+      },
+      "synthetic_en": {
+        "count": 27,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.4815,
+        "field_f1": 0.8984
+      },
+      "schemacast_shapes": {
+        "count": 55,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.3636,
+        "field_f1": 0.8661
+      },
+      "injection_traps": {
+        "count": 17,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.3529,
+        "field_f1": 0.9037
+      }
+    },
+    "Q8_0": {
+      "overall": {
+        "count": 574,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.9913,
+        "exact_match_rate": 0.6847,
+        "field_f1": 0.9461
+      },
+      "liquidai_en": {
+        "count": 402,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.99,
+        "exact_match_rate": 0.7836,
+        "field_f1": 0.9755
+      },
+      "liquidai_ar": {
+        "count": 41,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.6341,
+        "field_f1": 0.9357
+      },
+      "synthetic_ar": {
+        "count": 70,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.4286,
+        "field_f1": 0.91
+      },
+      "synthetic_mixed": {
+        "count": 34,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.9706,
+        "exact_match_rate": 0.2647,
+        "field_f1": 0.8543
+      },
+      "synthetic_en": {
+        "count": 27,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.4815,
+        "field_f1": 0.8984
+      },
+      "schemacast_shapes": {
+        "count": 55,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.3636,
+        "field_f1": 0.8675
+      },
+      "injection_traps": {
+        "count": 17,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.3529,
+        "field_f1": 0.9037
+      }
+    },
+    "Q6_K": {
+      "overall": {
+        "count": 574,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.9913,
+        "exact_match_rate": 0.6882,
+        "field_f1": 0.945
+      },
+      "liquidai_en": {
+        "count": 402,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.99,
+        "exact_match_rate": 0.7935,
+        "field_f1": 0.9763
+      },
+      "liquidai_ar": {
+        "count": 41,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.6585,
+        "field_f1": 0.9313
+      },
+      "synthetic_ar": {
+        "count": 70,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.4,
+        "field_f1": 0.9031
+      },
+      "synthetic_mixed": {
+        "count": 34,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.9706,
+        "exact_match_rate": 0.2647,
+        "field_f1": 0.8558
+      },
+      "synthetic_en": {
+        "count": 27,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.4444,
+        "field_f1": 0.8928
+      },
+      "schemacast_shapes": {
+        "count": 55,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.3273,
+        "field_f1": 0.8633
+      },
+      "injection_traps": {
+        "count": 17,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.2941,
+        "field_f1": 0.888
+      }
+    },
+    "Q5_K_M": {
+      "overall": {
+        "count": 574,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.9913,
+        "exact_match_rate": 0.6742,
+        "field_f1": 0.9438
+      },
+      "liquidai_en": {
+        "count": 402,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.99,
+        "exact_match_rate": 0.7637,
+        "field_f1": 0.974
+      },
+      "liquidai_ar": {
+        "count": 41,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.6585,
+        "field_f1": 0.9378
+      },
+      "synthetic_ar": {
+        "count": 70,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.4143,
+        "field_f1": 0.9096
+      },
+      "synthetic_mixed": {
+        "count": 34,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.9706,
+        "exact_match_rate": 0.3529,
+        "field_f1": 0.8528
+      },
+      "synthetic_en": {
+        "count": 27,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.4444,
+        "field_f1": 0.8798
+      },
+      "schemacast_shapes": {
+        "count": 55,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.3273,
+        "field_f1": 0.8553
+      },
+      "injection_traps": {
+        "count": 17,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.4118,
+        "field_f1": 0.9037
+      }
+    },
+    "Q4_K_M": {
+      "overall": {
+        "count": 574,
+        "json_valid_rate": 0.9983,
+        "schema_valid_rate": 0.9756,
+        "exact_match_rate": 0.6481,
+        "field_f1": 0.9369
+      },
+      "liquidai_en": {
+        "count": 402,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.9701,
+        "exact_match_rate": 0.7363,
+        "field_f1": 0.9692
+      },
+      "liquidai_ar": {
+        "count": 41,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.5854,
+        "field_f1": 0.9357
+      },
+      "synthetic_ar": {
+        "count": 70,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.4143,
+        "field_f1": 0.9043
+      },
+      "synthetic_mixed": {
+        "count": 34,
+        "json_valid_rate": 0.9706,
+        "schema_valid_rate": 0.9412,
+        "exact_match_rate": 0.3235,
+        "field_f1": 0.8529
+      },
+      "synthetic_en": {
+        "count": 27,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.4444,
+        "field_f1": 0.8369
+      },
+      "schemacast_shapes": {
+        "count": 55,
+        "json_valid_rate": 0.9818,
+        "schema_valid_rate": 0.9818,
+        "exact_match_rate": 0.3091,
+        "field_f1": 0.8332
+      },
+      "injection_traps": {
+        "count": 17,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.3529,
+        "field_f1": 0.8762
+      }
+    },
+    "Q3_K_M": {
+      "overall": {
+        "count": 574,
+        "json_valid_rate": 0.9913,
+        "schema_valid_rate": 0.953,
+        "exact_match_rate": 0.5488,
+        "field_f1": 0.9165
+      },
+      "liquidai_en": {
+        "count": 402,
+        "json_valid_rate": 0.995,
+        "schema_valid_rate": 0.9428,
+        "exact_match_rate": 0.6219,
+        "field_f1": 0.9488
+      },
+      "liquidai_ar": {
+        "count": 41,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.5122,
+        "field_f1": 0.8989
+      },
+      "synthetic_ar": {
+        "count": 70,
+        "json_valid_rate": 0.9571,
+        "schema_valid_rate": 0.9571,
+        "exact_match_rate": 0.3857,
+        "field_f1": 0.8745
+      },
+      "synthetic_mixed": {
+        "count": 34,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 0.9706,
+        "exact_match_rate": 0.2353,
+        "field_f1": 0.8258
+      },
+      "synthetic_en": {
+        "count": 27,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.3333,
+        "field_f1": 0.8611
+      },
+      "schemacast_shapes": {
+        "count": 55,
+        "json_valid_rate": 0.9636,
+        "schema_valid_rate": 0.9636,
+        "exact_match_rate": 0.3091,
+        "field_f1": 0.8291
+      },
+      "injection_traps": {
+        "count": 17,
+        "json_valid_rate": 1.0,
+        "schema_valid_rate": 1.0,
+        "exact_match_rate": 0.2353,
+        "field_f1": 0.878
+      }
+    },
+    "Q2_K": {
+      "overall": {
+        "count": 574,
+        "json_valid_rate": 0.108,
+        "schema_valid_rate": 0.0052,
+        "exact_match_rate": 0.0,
+        "field_f1": 0.0353
+      },
+      "liquidai_en": {
+        "count": 402,
+        "json_valid_rate": 0.1318,
+        "schema_valid_rate": 0.0,
+        "exact_match_rate": 0.0,
+        "field_f1": 0.0512
+      },
+      "liquidai_ar": {
+        "count": 41,
+        "json_valid_rate": 0.0976,
+        "schema_valid_rate": 0.0,
+        "exact_match_rate": 0.0,
+        "field_f1": 0.0203
+      },
+      "synthetic_ar": {
+        "count": 70,
+        "json_valid_rate": 0.0429,
+        "schema_valid_rate": 0.0286,
+        "exact_match_rate": 0.0,
+        "field_f1": 0.0046
+      },
+      "synthetic_mixed": {
+        "count": 34,
+        "json_valid_rate": 0.0294,
+        "schema_valid_rate": 0.0294,
+        "exact_match_rate": 0.0,
+        "field_f1": 0.0
+      },
+      "synthetic_en": {
+        "count": 27,
+        "json_valid_rate": 0.037,
+        "schema_valid_rate": 0.0,
+        "exact_match_rate": 0.0,
+        "field_f1": 0.0147
+      },
+      "schemacast_shapes": {
+        "count": 55,
+        "json_valid_rate": 0.0545,
+        "schema_valid_rate": 0.0545,
+        "exact_match_rate": 0.0,
+        "field_f1": 0.0028
+      },
+      "injection_traps": {
+        "count": 17,
+        "json_valid_rate": 0.0588,
+        "schema_valid_rate": 0.0,
+        "exact_match_rate": 0.0,
+        "field_f1": 0.0305
+      }
+    }
+  },
+  "breakage_vs_bf16": {
+    "Q8_0": {
+      "semantic_changed_rows": 10,
+      "text_changed_rows": 12,
+      "exact_regressed": 0,
+      "exact_improved": 0,
+      "by_field": {
+        "flows[].target": 8,
+        "flows[].source": 8,
+        "action_items[].due_date": 3,
+        "tasks[].due_date": 2,
+        "plan": 1,
+        "service_name": 1,
+        "meeting_date": 1,
+        "next_meeting_date": 1,
+        "funnel_name": 1,
+        "reference_id": 1,
+        "line_items[].quantity": 1,
+        "line_items[].description": 1
+      },
+      "by_value_type": {
+        "string": 21,
+        "date": 7,
+        "number": 1
+      },
+      "by_language": {
+        "en": 4,
+        "ar": 4,
+        "mixed": 2
+      },
+      "by_slice": {
+        "overall": 10,
+        "liquidai_en": 1,
+        "synthetic_ar": 4,
+        "synthetic_en": 3,
+        "schemacast_shapes": 5,
+        "synthetic_mixed": 2
+      }
+    },
+    "Q6_K": {
+      "semantic_changed_rows": 32,
+      "text_changed_rows": 36,
+      "exact_regressed": 5,
+      "exact_improved": 7,
+      "by_field": {
+        "special_clauses[]": 6,
+        "flows[].target": 5,
+        "tasks[].due_date": 4,
+        "service_name": 3,
+        "line_items[].description": 3,
+        "action_items[].due_date": 3,
+        "trend[].period": 3,
+        "flows[].source": 3,
+        "attachments[]": 3,
+        "carrier": 1,
+        "status": 1,
+        "assigned_to": 1,
+        "restaurant_name": 1,
+        "ingredients[].unit": 1,
+        "event_type": 1,
+        "amount": 1,
+        "balance_after": 1,
+        "total": 1,
+        "reservation_date": 1,
+        "address": 1,
+        "company": 1,
+        "email": 1,
+        "full_name": 1,
+        "phone": 1,
+        "website": 1
+      },
+      "by_value_type": {
+        "string": 44,
+        "number": 3,
+        "date": 15,
+        "null": 1
+      },
+      "by_language": {
+        "ar": 14,
+        "en": 16,
+        "mixed": 2
+      },
+      "by_slice": {
+        "overall": 32,
+        "liquidai_ar": 6,
+        "liquidai_en": 12,
+        "synthetic_ar": 8,
+        "injection_traps": 3,
+        "schemacast_shapes": 6,
+        "synthetic_en": 4,
+        "synthetic_mixed": 2
+      }
+    },
+    "Q5_K_M": {
+      "semantic_changed_rows": 54,
+      "text_changed_rows": 63,
+      "exact_regressed": 15,
+      "exact_improved": 9,
+      "by_field": {
+        "flows[].source": 16,
+        "flows[].target": 14,
+        "trend[].revenue_sar": 5,
+        "special_clauses[]": 4,
+        "line_items[].description": 4,
+        "records[].date": 4,
+        "items[].value": 4,
+        "extras[].price": 3,
+        "trend[].period": 3,
+        "funnel_name": 3,
+        "service_name": 2,
+        "other_parties[].name": 2,
+        "other_parties[].vehicle_plate": 2,
+        "facilitator": 2,
+        "assigned_engineer": 2,
+        "flows[].value": 2,
+        "assigned_to": 1,
+        "priority": 1,
+        "restaurant_name": 1,
+        "event_type": 1,
+        "start_time": 1,
+        "expiry_date": 1,
+        "subject": 1,
+        "deposit": 1,
+        "total": 1
+      },
+      "by_value_type": {
+        "string": 79,
+        "null": 4,
+        "date": 11,
+        "number": 17
+      },
+      "by_language": {
+        "en": 31,
+        "ar": 13,
+        "mixed": 10
+      },
+      "by_slice": {
+        "overall": 54,
+        "liquidai_en": 24,
+        "liquidai_ar": 3,
+        "synthetic_en": 7,
+        "synthetic_ar": 10,
+        "synthetic_mixed": 10,
+        "injection_traps": 2,
+        "schemacast_shapes": 14
+      }
+    },
+    "Q4_K_M": {
+      "semantic_changed_rows": 99,
+      "text_changed_rows": 127,
+      "exact_regressed": 34,
+      "exact_improved": 13,
+      "by_field": {
+        "records[].date": 14,
+        "flows[].target": 14,
+        "flows[].source": 11,
+        "records[].revenue_sar": 6,
+        "service_name": 5,
+        "records[].month": 5,
+        "board_name": 5,
+        "location": 4,
+        "agent_name": 4,
+        "other_parties[].vehicle_plate": 4,
+        "action_items[].due_date": 4,
+        "records[].active_users": 4,
+        "records[].avg_ticket_sar": 4,
+        "records[].growth_pct": 4,
+        "records[].orders": 4,
+        "other_parties": 3,
+        "funnel_name": 3,
+        "attachments[]": 3,
+        "items[].category": 3,
+        "trend[].period": 3,
+        "transaction_type": 2,
+        "vaccinations[].date_given": 2,
+        "vaccinations[].next_due_date": 2,
+        "vaccinations[].vaccine": 2,
+        "injuries[].insurer": 2
+      },
+      "by_value_type": {
+        "string": 123,
+        "number": 30,
+        "null": 3,
+        "date": 41,
+        "array": 3,
+        "boolean": 1,
+        "unparsed_or_structure": 1
+      },
+      "by_language": {
+        "en": 58,
+        "ar": 27,
+        "mixed": 14
+      },
+      "by_slice": {
+        "overall": 99,
+        "liquidai_en": 49,
+        "liquidai_ar": 8,
+        "synthetic_ar": 19,
+        "synthetic_en": 9,
+        "synthetic_mixed": 14,
+        "schemacast_shapes": 23,
+        "injection_traps": 7
+      }
+    },
+    "Q3_K_M": {
+      "semantic_changed_rows": 195,
+      "text_changed_rows": 214,
+      "exact_regressed": 91,
+      "exact_improved": 13,
+      "by_field": {
+        "flows[].source": 36,
+        "flows[].target": 32,
+        "vaccinations[].date_given": 15,
+        "vaccinations[].next_due_date": 14,
+        "flows[].value": 14,
+        "other_parties[].vehicle_plate": 12,
+        "line_items[].description": 12,
+        "action_items[].due_date": 10,
+        "tasks[].due_date": 10,
+        "records[].date": 8,
+        "veterinarian": 7,
+        "other_parties[].insurer": 6,
+        "other_parties[].name": 6,
+        "billing_cycle": 6,
+        "reporting_vehicle_plate": 6,
+        "service_name": 6,
+        "notes": 6,
+        "<unparsed or non-json>": 5,
+        "other_parties": 5,
+        "agent_name": 5,
+        "property_type": 5,
+        "plan": 5,
+        "line_items[].unit_price": 5,
+        "records[].month": 5,
+        "trend[].period": 5
+      },
+      "by_value_type": {
+        "string": 267,
+        "null": 15,
+        "number": 60,
+        "date": 100,
+        "unparsed_or_structure": 5,
+        "array": 5,
+        "boolean": 1
+      },
+      "by_language": {
+        "en": 126,
+        "ar": 49,
+        "mixed": 20
+      },
+      "by_slice": {
+        "overall": 195,
+        "liquidai_en": 113,
+        "liquidai_ar": 17,
+        "synthetic_ar": 32,
+        "injection_traps": 7,
+        "synthetic_en": 13,
+        "synthetic_mixed": 20,
+        "schemacast_shapes": 30
+      }
+    },
+    "Q2_K": {
+      "semantic_changed_rows": 574,
+      "text_changed_rows": 574,
+      "exact_regressed": 393,
+      "exact_improved": 0,
+      "by_field": {
+        "<unparsed or non-json>": 512,
+        "currency": 35,
+        "end_date": 14,
+        "start_date": 14,
+        "location": 11,
+        "tuition_fee": 10,
+        "schedule": 9,
+        "records[].date": 8,
+        "records[].defect_rate_pct": 8,
+        "records[].revenue_sar": 8,
+        "event_date": 7,
+        "dress_code": 6,
+        "host": 6,
+        "rsvp_deadline": 6,
+        "patient_name": 6,
+        "appointment_date": 5,
+        "appointment_type": 5,
+        "start_time": 5,
+        "venue": 5,
+        "quantity": 5,
+        "hours_worked": 5,
+        "pay_date": 5,
+        "pay_period_end": 5,
+        "pay_period_start": 5,
+        "total_deductions": 5
+      },
+      "by_value_type": {
+        "date": 109,
+        "string": 308,
+        "unparsed_or_structure": 512,
+        "number": 116,
+        "boolean": 17,
+        "null": 24
+      },
+      "by_language": {
+        "en": 429,
+        "ar": 111,
+        "mixed": 34
+      },
+      "by_slice": {
+        "overall": 574,
+        "liquidai_en": 402,
+        "liquidai_ar": 41,
+        "synthetic_ar": 70,
+        "injection_traps": 17,
+        "schemacast_shapes": 55,
+        "synthetic_en": 27,
+        "synthetic_mixed": 34
+      }
+    }
+  },
+  "example_rows": [
+    {
+      "level": "Q4_K_M",
+      "id": "liquidai_test_108",
+      "language": "en",
+      "field_diffs": [
+        {
+          "field": "arrival_airport",
+          "baseline": "CNS",
+          "candidate": "BNE"
+        }
+      ],
+      "baseline_pred": "{\"booking_reference\":\"Q7X4P2\",\"passengers\":[{\"name\":\"Maya Ainsworth\",\"ticket_number\":\"081-2345678901\"}],\"airline\":\"Dunewren Air\",\"flight_number\":\"DN218\",\"departure_airport\":\"MEL\",\"arrival_airport\":\"CNS\",\"departure_date\":\"2023-01-20\",\"departure_time\":\"07:05\",\"return_date\":\"2023-02-12\",\"cabin_class\":\"economy\",\"checked_bags\":1,\"total_price\":286.4,\"currency\":\"AUD\"}",
+      "candidate_pred": "{\"booking_reference\":\"Q7X4P2\",\"passengers\":[{\"name\":\"Maya Ainsworth\",\"ticket_number\":\"081-2345678901\"}],\"airline\":\"Dunewren Air\",\"flight_number\":\"DN218\",\"departure_airport\":\"MEL\",\"arrival_airport\":\"BNE\",\"departure_date\":\"2023-01-20\",\"departure_time\":\"07:05\",\"return_date\":\"2023-02-12\",\"cabin_class\":\"economy\",\"checked_bags\":1,\"total_price\":286.4,\"currency\":\"AUD\"}"
+    },
+    {
+      "level": "Q4_K_M",
+      "id": "liquidai_test_110",
+      "language": "en",
+      "field_diffs": [
+        {
+          "field": "issuing_authority",
+          "baseline": null,
+          "candidate": "Ravondale Civil Works Pty Ltd"
+        }
+      ],
+      "baseline_pred": "{\"notice_number\":\"PN-25-061784\",\"license_plate\":\"QNT 742\",\"issue_date\":\"2025-06-21\",\"issue_time\":null,\"location\":\"Disabled Bay 4, 86 Wrenlow Lane, Southport QLD 4211\",\"violation\":\"Parked in a disabled parking bay without a valid disability access permit\",\"fine_amount\":286,\"reduced_amount\":143,\"currency\":\"AUD\",\"payment_deadline\":\"2025-07-19\",\"issuing_authority\":null}",
+      "candidate_pred": "{\"notice_number\":\"PN-25-061784\",\"license_plate\":\"QNT 742\",\"issue_date\":\"2025-06-21\",\"issue_time\":null,\"location\":\"Disabled Bay 4, 86 Wrenlow Lane, Southport QLD 4211\",\"violation\":\"Parked in a disabled parking bay without a valid disability access permit\",\"fine_amount\":286,\"reduced_amount\":143,\"currency\":\"AUD\",\"payment_deadline\":\"2025-07-19\",\"issuing_authority\":\"Ravondale Civil Works Pty Ltd\"}"
+    },
+    {
+      "level": "Q4_K_M",
+      "id": "liquidai_test_115",
+      "language": "en",
+      "field_diffs": [
+        {
+          "field": "response_deadline",
+          "baseline": "2023-05-05",
+          "candidate": "2023-05-11"
+        }
+      ],
+      "baseline_pred": "{\"school_name\":\"Rillstown Community School\",\"notice_type\":\"event\",\"subject\":\"Class Photo Day – 6th Class\",\"class_or_grade\":\"6th Class\",\"event_date\":\"2023-05-11\",\"start_time\":\"09:30\",\"cost\":12.5,\"currency\":\"EUR\",\"response_deadline\":\"2023-05-05\",\"items_to_bring\":[{\"item\":\"Full school uniform\"},{\"item\":\"Clean indoor shoes\"},{\"item\":\"A comb and a hairbrush\"}],\"signed_by\":\"Niamh Arnold\"}",
+      "candidate_pred": "{\"school_name\":\"Rillstown Community School\",\"notice_type\":\"event\",\"subject\":\"Class Photo Day – 6th Class\",\"class_or_grade\":\"6th Class\",\"event_date\":\"2023-05-11\",\"start_time\":\"09:30\",\"cost\":12.5,\"currency\":\"EUR\",\"response_deadline\":\"2023-05-11\",\"items_to_bring\":[{\"item\":\"Full school uniform\"},{\"item\":\"Clean indoor shoes\"},{\"item\":\"A comb and a hairbrush\"}],\"signed_by\":\"Niamh Arnold\"}"
+    }
+  ]
+}

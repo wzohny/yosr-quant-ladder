@@ -1,0 +1,56 @@
+{
+  "Q4_K_M": {
+    "published": {
+      "json_valid_rate": 1.0,
+      "schema_valid_rate": 0.9774,
+      "exact_match_rate": 0.6498,
+      "field_f1": 0.9376
+    },
+    "rebuilt_from_bf16": {
+      "json_valid_rate": 0.9983,
+      "schema_valid_rate": 0.9756,
+      "exact_match_rate": 0.6481,
+      "field_f1": 0.9369
+    },
+    "diff_published_vs_rebuilt": {
+      "total_rows": 574,
+      "text_changed": 14,
+      "semantic_changed": 11,
+      "exact_regressed": 4,
+      "exact_improved": 3,
+      "net_exact_delta": -1,
+      "schema_regressed": 1,
+      "schema_improved": 0,
+      "json_regressed": 1,
+      "json_improved": 0
+    },
+    "lease_invoice_syn_00591_same": false
+  },
+  "Q8_0": {
+    "published": {
+      "json_valid_rate": 1.0,
+      "schema_valid_rate": 0.9913,
+      "exact_match_rate": 0.6847,
+      "field_f1": 0.9461
+    },
+    "rebuilt_from_bf16": {
+      "json_valid_rate": 1.0,
+      "schema_valid_rate": 0.9913,
+      "exact_match_rate": 0.6847,
+      "field_f1": 0.9461
+    },
+    "diff_published_vs_rebuilt": {
+      "total_rows": 574,
+      "text_changed": 0,
+      "semantic_changed": 0,
+      "exact_regressed": 0,
+      "exact_improved": 0,
+      "net_exact_delta": 0,
+      "schema_regressed": 0,
+      "schema_improved": 0,
+      "json_regressed": 0,
+      "json_improved": 0
+    },
+    "lease_invoice_syn_00591_same": true
+  }
+}

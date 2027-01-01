@@ -1,0 +1,13 @@
+{
+  "total_rows": 574,
+  "text_changed": 0,
+  "semantic_changed": 0,
+  "exact_regressed": 0,
+  "exact_improved": 0,
+  "net_exact_delta": 0,
+  "schema_regressed": 0,
+  "schema_improved": 0,
+  "json_regressed": 0,
+  "json_improved": 0,
+  "changed_rows": []
+}

@@ -1,0 +1,14 @@
+{
+  "level": "Q4_K_M",
+  "id": "liquidai_test_115",
+  "language": "en",
+  "field_diffs": [
+    {
+      "field": "response_deadline",
+      "baseline": "2023-05-05",
+      "candidate": "2023-05-11"
+    }
+  ],
+  "baseline_pred": "{\"school_name\":\"Rillstown Community School\",\"notice_type\":\"event\",\"subject\":\"Class Photo Day – 6th Class\",\"class_or_grade\":\"6th Class\",\"event_date\":\"2023-05-11\",\"start_time\":\"09:30\",\"cost\":12.5,\"currency\":\"EUR\",\"response_deadline\":\"2023-05-05\",\"items_to_bring\":[{\"item\":\"Full school uniform\"},{\"item\":\"Clean indoor shoes\"},{\"item\":\"A comb and a hairbrush\"}],\"signed_by\":\"Niamh Arnold\"}",
+  "candidate_pred": "{\"school_name\":\"Rillstown Community School\",\"notice_type\":\"event\",\"subject\":\"Class Photo Day – 6th Class\",\"class_or_grade\":\"6th Class\",\"event_date\":\"2023-05-11\",\"start_time\":\"09:30\",\"cost\":12.5,\"currency\":\"EUR\",\"response_deadline\":\"2023-05-11\",\"items_to_bring\":[{\"item\":\"Full school uniform\"},{\"item\":\"Clean indoor shoes\"},{\"item\":\"A comb and a hairbrush\"}],\"signed_by\":\"Niamh Arnold\"}"
+}

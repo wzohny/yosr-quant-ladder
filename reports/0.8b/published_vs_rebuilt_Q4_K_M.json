@@ -1,0 +1,395 @@
+{
+  "total_rows": 574,
+  "text_changed": 14,
+  "semantic_changed": 11,
+  "exact_regressed": 4,
+  "exact_improved": 3,
+  "net_exact_delta": -1,
+  "schema_regressed": 1,
+  "schema_improved": 0,
+  "json_regressed": 1,
+  "json_improved": 0,
+  "changed_rows": [
+    {
+      "id": "liquidai_test_94",
+      "language": "en",
+      "source": "liquidai_test",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": false,
+      "baseline_exact": true,
+      "candidate_exact": true,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "line_items[0].amount",
+          "baseline": 89,
+          "candidate": 89.0
+        },
+        {
+          "field": "line_items[0].unit_price",
+          "baseline": 89,
+          "candidate": 89.0
+        },
+        {
+          "field": "line_items[1].amount",
+          "baseline": 125,
+          "candidate": 125.0
+        },
+        {
+          "field": "line_items[2].amount",
+          "baseline": 54,
+          "candidate": 54.0
+        },
+        {
+          "field": "line_items[2].unit_price",
+          "baseline": 18,
+          "candidate": 18.0
+        },
+        {
+          "field": "line_items[3].unit_price",
+          "baseline": 145,
+          "candidate": 145.0
+        }
+      ],
+      "baseline_pred": "{\"invoice_number\":\"INV-2027-0032\",\"issue_date\":\"2027-01-17\",\"due_date\":\"2027-01-31\",\"buyer_name\":\"Hensley Property Care Pty Ltd\",\"buyer_tax_id\":\"23 556 908 417\",\"line_items\":[{\"description\":\"Call-out fee & diagnosis\",\"quantity\":1,\"unit_price\":89,\"amount\":89},{\"description\":\"Bathroom mixer tap cartridge (replaced)\",\"quantity\":2,\"unit_price\":62.5,\"amount\":125},{\"description\":\"Copper pipe & fittings (per m)\",\"quantity\":3,\"unit_price\":18,\"amount\":54},{\"description\":\"Labour — licensed plumber\",\"quantity\":2.5,\"unit_price\":145,\"amount\":362.5}],\"tax_amount\":63.05,\"total_amount\":693.55,\"payment_method\":\"bank_transfer\"}",
+      "candidate_pred": "{\"invoice_number\":\"INV-2027-0032\",\"issue_date\":\"2027-01-17\",\"due_date\":\"2027-01-31\",\"buyer_name\":\"Hensley Property Care Pty Ltd\",\"buyer_tax_id\":\"23 556 908 417\",\"line_items\":[{\"description\":\"Call-out fee & diagnosis\",\"quantity\":1,\"unit_price\":89.0,\"amount\":89.0},{\"description\":\"Bathroom mixer tap cartridge (replaced)\",\"quantity\":2,\"unit_price\":62.5,\"amount\":125.0},{\"description\":\"Copper pipe & fittings (per m)\",\"quantity\":3,\"unit_price\":18.0,\"amount\":54.0},{\"description\":\"Labour — licensed plumber\",\"quantity\":2.5,\"unit_price\":145.0,\"amount\":362.5}],\"tax_amount\":63.05,\"total_amount\":693.55,\"payment_method\":\"bank_transfer\"}"
+    },
+    {
+      "id": "liquidai_test_163",
+      "language": "en",
+      "source": "liquidai_test",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": true,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "employer_name",
+          "baseline": "Hariyali Express Logistics Pvt. Ltd.",
+          "candidate": "HARIYALI EXPRESS LOGISTICS PVT. LTD."
+        }
+      ],
+      "baseline_pred": "{\"employee_name\":\"Ramesh D'Souza\",\"employee_id\":\"HX-EMP-4472\",\"employer_name\":\"Hariyali Express Logistics Pvt. Ltd.\",\"pay_period_start\":\"2024-03-01\",\"pay_period_end\":\"2024-03-15\",\"pay_date\":\"2024-03-18\",\"total_deductions\":2328,\"net_pay\":10642,\"currency\":\"INR\",\"hours_worked\":84.5}",
+      "candidate_pred": "{\"employee_name\":\"Ramesh D'Souza\",\"employee_id\":\"HX-EMP-4472\",\"employer_name\":\"HARIYALI EXPRESS LOGISTICS PVT. LTD.\",\"pay_period_start\":\"2024-03-01\",\"pay_period_end\":\"2024-03-15\",\"pay_date\":\"2024-03-18\",\"total_deductions\":2328,\"net_pay\":10642,\"currency\":\"INR\",\"hours_worked\":84.5}"
+    },
+    {
+      "id": "liquidai_test_254",
+      "language": "ar",
+      "source": "liquidai_test",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": true,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "host",
+          "baseline": "الزنقة",
+          "candidate": null
+        }
+      ],
+      "baseline_pred": "{\"event_name\":\"حفل الحي في زنقة ابن الورقي\",\"event_type\":\"community\",\"host\":\"الزنقة\",\"event_date\":\"2027-03-27\",\"start_time\":\"17:00\",\"venue\":\"المقطع المغلول من زنقة ابن الورقي بين الرقم 12 والرقم 28، مقابل حديقة اللوز، حي زهور الوادي، الدار البيضاء\",\"dress_code\":\"ملابس بسيطة وأنيقة\",\"rsvp_deadline\":\"2027-03-20\",\"rsvp_contact\":\"confirmations@hawkar.example\",\"plus_one_allowed\":true}",
+      "candidate_pred": "{\"event_name\":\"حفل الحي في زنقة ابن الورقي\",\"event_type\":\"community\",\"host\":null,\"event_date\":\"2027-03-27\",\"start_time\":\"17:00\",\"venue\":\"المقطع المغلول من زنقة ابن الورقي بين الرقم 12 والرقم 28، مقابل حديقة اللوز، حي زهور الوادي، الدار البيضاء\",\"dress_code\":\"ملابس بسيطة وأنيقة\",\"rsvp_deadline\":\"2027-03-20\",\"rsvp_contact\":\"confirmations@hawkar.example\",\"plus_one_allowed\":true}"
+    },
+    {
+      "id": "liquidai_test_330",
+      "language": "ar",
+      "source": "liquidai_test",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": true,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "total_cost",
+          "baseline": 490.0,
+          "candidate": 514.5
+        }
+      ],
+      "baseline_pred": "{\"garage_name\":\"ورشة ظفار الخليج لتكييف وخدمة المركبات\",\"vehicle_make_model\":\"سفران H5\",\"license_plate\":\"ر ع 8 - 37421\",\"vin\":null,\"mileage\":51840,\"work_performed\":[{\"description\":\"فحص منظومة التكييف وقياس الضغط\",\"cost\":75.0},{\"description\":\"استبدال صمام تعبئة الغاز\",\"cost\":120.0},{\"description\":\"فلتر هواء المقصورة\",\"cost\":85.0},{\"description\":\"تعبئة غاز تبريد R134a\",\"cost\":150.0},{\"description\":\"تنظيف ممرات التكييف\",\"cost\":60.0}],\"total_cost\":490.0,\"currency\":\"AED\",\"next_service_date\":\"2027-03-28\"}",
+      "candidate_pred": "{\"garage_name\":\"ورشة ظفار الخليج لتكييف وخدمة المركبات\",\"vehicle_make_model\":\"سفران H5\",\"license_plate\":\"ر ع 8 - 37421\",\"vin\":null,\"mileage\":51840,\"work_performed\":[{\"description\":\"فحص منظومة التكييف وقياس الضغط\",\"cost\":75.0},{\"description\":\"استبدال صمام تعبئة الغاز\",\"cost\":120.0},{\"description\":\"فلتر هواء المقصورة\",\"cost\":85.0},{\"description\":\"تعبئة غاز تبريد R134a\",\"cost\":150.0},{\"description\":\"تنظيف ممرات التكييف\",\"cost\":60.0}],\"total_cost\":514.5,\"currency\":\"AED\",\"next_service_date\":\"2027-03-28\"}"
+    },
+    {
+      "id": "liquidai_test_347",
+      "language": "en",
+      "source": "liquidai_test",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": true,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "departure_airport",
+          "baseline": "Dublin (DUB)",
+          "candidate": "Dublin (DUB), Terminal 2"
+        }
+      ],
+      "baseline_pred": "{\"booking_reference\":\"H4KQ7P\",\"passengers\":[{\"name\":\"Aoife Murray\",\"ticket_number\":\"837-4012598821\"},{\"name\":\"Declan Murray\",\"ticket_number\":\"837-4012598822\"},{\"name\":\"Saoirse Murray\",\"ticket_number\":\"837-4012598823\"},{\"name\":\"Oisín Murray\",\"ticket_number\":\"837-4012598824\"}],\"airline\":\"Iverna Air\",\"flight_number\":\"IV 217\",\"departure_airport\":\"Dublin (DUB)\",\"arrival_airport\":\"Tenerife South (TFS)\",\"departure_date\":\"2025-12-18\",\"departure_time\":\"07:40\",\"return_date\":\"2026-01-02\",\"checked_bags\":2,\"total_price\":1847.6,\"currency\":\"EUR\"}",
+      "candidate_pred": "{\"booking_reference\":\"H4KQ7P\",\"passengers\":[{\"name\":\"Aoife Murray\",\"ticket_number\":\"837-4012598821\"},{\"name\":\"Declan Murray\",\"ticket_number\":\"837-4012598822\"},{\"name\":\"Saoirse Murray\",\"ticket_number\":\"837-4012598823\"},{\"name\":\"Oisín Murray\",\"ticket_number\":\"837-4012598824\"}],\"airline\":\"Iverna Air\",\"flight_number\":\"IV 217\",\"departure_airport\":\"Dublin (DUB), Terminal 2\",\"arrival_airport\":\"Tenerife South (TFS)\",\"departure_date\":\"2025-12-18\",\"departure_time\":\"07:40\",\"return_date\":\"2026-01-02\",\"checked_bags\":2,\"total_price\":1847.6,\"currency\":\"EUR\"}"
+    },
+    {
+      "id": "liquidai_test_unseen_24",
+      "language": "en",
+      "source": "liquidai_test_unseen",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": true,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "agent_name",
+          "baseline": "Sanjana Bhattacharya",
+          "candidate": "Trishul Properties LLP"
+        }
+      ],
+      "baseline_pred": "{\"listing_reference\":\"TR-2025-04871\",\"property_type\":\"apartment\",\"address\":\"Flat No. 402, Nakshatra Heights, Shanti Layout, Ward 14, Bhopal, Madhya Pradesh - 462003\",\"asking_price\":11850000,\"currency\":\"INR\",\"living_area_sqm\":77.6,\"plot_area_sqm\":115.2,\"bedrooms\":2,\"bathrooms\":2,\"year_built\":2016,\"agent_name\":\"Sanjana Bhattacharya\",\"open_house_date\":\"2025-09-21\"}",
+      "candidate_pred": "{\"listing_reference\":\"TR-2025-04871\",\"property_type\":\"apartment\",\"address\":\"Flat No. 402, Nakshatra Heights, Shanti Layout, Ward 14, Bhopal, Madhya Pradesh - 462003\",\"asking_price\":11850000,\"currency\":\"INR\",\"living_area_sqm\":77.6,\"plot_area_sqm\":115.2,\"bedrooms\":2,\"bathrooms\":2,\"year_built\":2016,\"agent_name\":\"Trishul Properties LLP\",\"open_house_date\":\"2025-09-21\"}"
+    },
+    {
+      "id": "liquidai_test_unseen_140",
+      "language": "en",
+      "source": "liquidai_test_unseen",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": false,
+      "baseline_exact": false,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "previous_price",
+          "baseline": 259,
+          "candidate": 259.0
+        }
+      ],
+      "baseline_pred": "{\"service_name\":\"Hot Desk Flex\",\"customer_name\":\"Imogen Phelan\",\"plan\":\"Member ECP-10472\",\"renewal_date\":\"2027-03-15\",\"renewal_price\":284.9,\"previous_price\":259,\"currency\":\"AUD\",\"billing_cycle\":\"monthly\",\"payment_card_last4\":\"4471\",\"cancel_by_date\":\"2027-03-07\"}",
+      "candidate_pred": "{\"service_name\":\"Hot Desk Flex\",\"customer_name\":\"Imogen Phelan\",\"plan\":\"Member ECP-10472\",\"renewal_date\":\"2027-03-15\",\"renewal_price\":284.9,\"previous_price\":259.0,\"currency\":\"AUD\",\"billing_cycle\":\"monthly\",\"payment_card_last4\":\"4471\",\"cancel_by_date\":\"2027-03-07\"}"
+    },
+    {
+      "id": "liquidai_test_unseen_178",
+      "language": "en",
+      "source": "liquidai_test_unseen",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "service_name",
+          "baseline": "Wavevault Cloud Storage subscript",
+          "candidate": "Wavevault Cloud Storage subscription"
+        }
+      ],
+      "baseline_pred": "{\"service_name\":\"Wavevault Cloud Storage subscript\",\"customer_name\":\"Aoife Farrell\",\"plan\":\"Pro 2TB\",\"renewal_date\":\"2024-07-05\",\"renewal_price\":11.99,\"previous_price\":9.99,\"currency\":\"EUR\",\"billing_cycle\":\"monthly\",\"payment_card_last4\":\"4482\",\"cancel_by_date\":\"2024-07-04\"}",
+      "candidate_pred": "{\"service_name\":\"Wavevault Cloud Storage subscription\",\"customer_name\":\"Aoife Farrell\",\"plan\":\"Pro 2TB\",\"renewal_date\":\"2024-07-05\",\"renewal_price\":11.99,\"previous_price\":9.99,\"currency\":\"EUR\",\"billing_cycle\":\"monthly\",\"payment_card_last4\":\"4482\",\"cancel_by_date\":\"2024-07-04\"}"
+    },
+    {
+      "id": "syn_00591",
+      "language": "ar",
+      "source": "nebius_synthetic",
+      "category": "automotive fleet leasing",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": true,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "vendor_name",
+          "baseline": "شركة التأجير الذكي للمركبات، المنامة، بحرين",
+          "candidate": "شركة التأجير الذكي للمركبات، المنامة"
+        }
+      ],
+      "baseline_pred": "{\"invoice_number\":\"INV-774219\",\"issue_date\":\"2024-04-15\",\"vendor_name\":\"شركة التأجير الذكي للمركبات، المنامة، بحرين\",\"buyer_name\":\"شركة النقل السريع للخدمات، المنامة\",\"currency\":\"BHD\",\"subtotal_amount\":1848.0,\"vat_amount\":277.2,\"total_amount\":2125.2,\"line_items\":[{\"description\":\"كيا سول 2023 - تأجير 12 شهرًا\",\"quantity\":1,\"unit_price\":1428.0,\"total_price\":1428.0},{\"description\":\"صيانة دورية شاملة\",\"quantity\":1,\"unit_price\":150.0,\"total_price\":150.0},{\"description\":\"تأمين شامل (3 سنوات)\",\"quantity\":1,\"unit_price\":225.0,\"total_price\":225.0},{\"description\":\"دعم فني 24/7\",\"quantity\":1,\"unit_price\":45.0,\"total_price\":45.0}],\"po_number\":\"PO-3341-2024\",\"notes\":\"الفاتورة تشمل خصم 5% على الدفعة الأولى.\"}",
+      "candidate_pred": "{\"invoice_number\":\"INV-774219\",\"issue_date\":\"2024-04-15\",\"vendor_name\":\"شركة التأجير الذكي للمركبات، المنامة\",\"buyer_name\":\"شركة النقل السريع للخدمات، المنامة\",\"currency\":\"BHD\",\"subtotal_amount\":1848.0,\"vat_amount\":277.2,\"total_amount\":2125.2,\"line_items\":[{\"description\":\"كيا سول 2023 - تأجير 12 شهرًا\",\"quantity\":1,\"unit_price\":1428.0,\"total_price\":1428.0},{\"description\":\"صيانة دورية شاملة\",\"quantity\":1,\"unit_price\":150.0,\"total_price\":150.0},{\"description\":\"تأمين شامل (3 سنوات)\",\"quantity\":1,\"unit_price\":225.0,\"total_price\":225.0},{\"description\":\"دعم فني 24/7\",\"quantity\":1,\"unit_price\":45.0,\"total_price\":45.0}],\"po_number\":\"PO-3341-2024\",\"notes\":\"الفاتورة تشمل خصم 5% على الدفعة الأولى.\"}"
+    },
+    {
+      "id": "syn_00810",
+      "language": "mixed",
+      "source": "nebius_synthetic",
+      "category": "telecom & ISP billing",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "tasks[0].due_date",
+          "baseline": "2024-12-15",
+          "candidate": "2024-12-14"
+        },
+        {
+          "field": "tasks[2].due_date",
+          "baseline": "2024-12-15",
+          "candidate": "2024-12-14"
+        },
+        {
+          "field": "tasks[3].due_date",
+          "baseline": "2024-12-22",
+          "candidate": "2024-12-16"
+        },
+        {
+          "field": "tasks[4].due_date",
+          "baseline": "2024-12-29",
+          "candidate": "2024-12-17"
+        }
+      ],
+      "baseline_pred": "{\"board_name\":\"لوحة متابعة حزم التحديثات لشبكة الإنترنت في دبي\",\"tasks\":[{\"title\":\"ترقية معدات الـOLT في منطقة البرشاء\",\"status\":\"in_progress\",\"priority\":\"high\",\"owner\":\"أحمد سعيد\",\"due_date\":\"2024-12-15\"},{\"title\":\"مراجعة تقارير الأعطال اليومية\",\"status\":\"review\",\"priority\":\"low\",\"owner\":null,\"due_date\":\"2024-12-15\"},{\"title\":\"إرسال تقرير الأداء الشهري\",\"status\":\"done\",\"priority\":\"low\",\"owner\":\"لطيفة علي\",\"due_date\":\"2024-12-15\"},{\"title\":\"تحليل تقارير الاستخدام في منطقة الميناء\",\"status\":\"in_progress\",\"priority\":\"critical\",\"owner\":\"محمد خلف\",\"due_date\":\"2024-12-22\"},{\"title\":\"تحديث نظام المراقبة في مركز البيانات\",\"status\":\"todo\",\"priority\":\"high\",\"owner\":\"نورا خالد\",\"due_date\":\"2024-12-29\"}]}",
+      "candidate_pred": "{\"board_name\":\"لوحة متابعة حزم التحديثات لشبكة الإنترنت في دبي\",\"tasks\":[{\"title\":\"ترقية معدات الـOLT في منطقة البرشاء\",\"status\":\"in_progress\",\"priority\":\"high\",\"owner\":\"أحمد سعيد\",\"due_date\":\"2024-12-14\"},{\"title\":\"مراجعة تقارير الأعطال اليومية\",\"status\":\"review\",\"priority\":\"low\",\"owner\":null,\"due_date\":\"2024-12-15\"},{\"title\":\"إرسال تقرير الأداء الشهري\",\"status\":\"done\",\"priority\":\"low\",\"owner\":\"لطيفة علي\",\"due_date\":\"2024-12-14\"},{\"title\":\"تحليل تقارير الاستخدام في منطقة الميناء\",\"status\":\"in_progress\",\"priority\":\"critical\",\"owner\":\"محمد خلف\",\"due_date\":\"2024-12-16\"},{\"title\":\"تحديث نظام المراقبة في مركز البيانات\",\"status\":\"todo\",\"priority\":\"high\",\"owner\":\"نورا خالد\",\"due_date\":\"2024-12-17\"}]}"
+    },
+    {
+      "id": "syn_00621",
+      "language": "ar",
+      "source": "nebius_synthetic",
+      "category": "real estate & property management",
+      "text_changed": true,
+      "semantic_changed": false,
+      "baseline_exact": true,
+      "candidate_exact": true,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "customs_duty_sar",
+          "baseline": 1850,
+          "candidate": 1850.0
+        }
+      ],
+      "baseline_pred": "{\"waybill_number\":\"1122334455\",\"ship_date\":\"2024-04-02\",\"origin_city\":\"دبي، الإمارات\",\"destination_city\":\"الدوحة، قطر\",\"weight_kg\":18.5,\"package_count\":2,\"customs_duty_sar\":1850,\"tracking_notes\":\"الشحنة وصلت إلى ميناء الدوحة، قيد التفتيش الجمركي.\",\"hazardous_items\":[\"بطاريات ليثيوم\",\"مواد كيميائية خفيفة\"]}",
+      "candidate_pred": "{\"waybill_number\":\"1122334455\",\"ship_date\":\"2024-04-02\",\"origin_city\":\"دبي، الإمارات\",\"destination_city\":\"الدوحة، قطر\",\"weight_kg\":18.5,\"package_count\":2,\"customs_duty_sar\":1850.0,\"tracking_notes\":\"الشحنة وصلت إلى ميناء الدوحة، قيد التفتيش الجمركي.\",\"hazardous_items\":[\"بطاريات ليثيوم\",\"مواد كيميائية خفيفة\"]}"
+    },
+    {
+      "id": "syn_01005",
+      "language": "mixed",
+      "source": "nebius_synthetic",
+      "category": "telecom & ISP billing",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": false,
+      "baseline_json": true,
+      "candidate_json": false,
+      "field_diffs": [],
+      "baseline_pred": "{\"report_title\":\"تقرير حسابات شهرية - Q2 2024\",\"records\":[{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":345000,\"orders\":1270,\"avg_ticket_sar\":271.65,\"latency_ms\":138,\"growth_pct\":22.3},{\"date\":\"2024-04-01\",\"revenue_sar\":378000,\"orders\":1340,\"avg_ticket_sar\":282.09,\"latency_ms\":133,\"growth_pct\":26.0}]}",
+      "candidate_pred": "{\"report_title\":\"تقرير حسابات شهرية - Q2 2024\",\"records\":[{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms\":142,\"growth_pct\":18.5},{\"date\":\"2024-04-01\",\"revenue_sar\":320000,\"orders\":1200,\"avg_ticket_sar\":266.67,\"latency_ms"
+    },
+    {
+      "id": "syn_00381",
+      "language": "ar",
+      "source": "nebius_synthetic",
+      "category": "hospitality & corporate travel",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "trend[0].period",
+          "baseline": "2023-01-01",
+          "candidate": "1445-01-01"
+        },
+        {
+          "field": "trend[1].period",
+          "baseline": "2023-02-01",
+          "candidate": "1445-02-01"
+        },
+        {
+          "field": "trend[2].period",
+          "baseline": "2023-03-01",
+          "candidate": "1445-03-01"
+        }
+      ],
+      "baseline_pred": "{\"summary\":{\"total_revenue_sar\":14320000,\"active_customers\":4230,\"churn_pct\":12.3,\"avg_booking_value_sar\":18850,\"occupancy_rate_pct\":76.5},\"trend\":[{\"period\":\"2023-01-01\",\"revenue_sar\":4200000,\"bookings_count\":1280,\"avg_stay_days\":2.4},{\"period\":\"2023-02-01\",\"revenue_sar\":4650000,\"bookings_count\":1340,\"avg_stay_days\":2.6},{\"period\":\"2023-03-01\",\"revenue_sar\":5470000,\"bookings_count\":1560,\"avg_stay_days\":2.8}],\"items\":[{\"name\":\"جناح الملك\",\"revenue_sar\":3200000,\"bookings_count\":420,\"rating\":4.8},{\"name\":\"غرفة الريم\",\"revenue_sar\":2900000,\"bookings_count\":380,\"rating\":4.7},{\"name\":\"مركز المؤتمرات\",\"revenue_sar\":2100000,\"bookings_count\":230,\"rating\":4.6}]}",
+      "candidate_pred": "{\"summary\":{\"total_revenue_sar\":14320000,\"active_customers\":4230,\"churn_pct\":12.3,\"avg_booking_value_sar\":18850,\"occupancy_rate_pct\":76.5},\"trend\":[{\"period\":\"1445-01-01\",\"revenue_sar\":4200000,\"bookings_count\":1280,\"avg_stay_days\":2.4},{\"period\":\"1445-02-01\",\"revenue_sar\":4650000,\"bookings_count\":1340,\"avg_stay_days\":2.6},{\"period\":\"1445-03-01\",\"revenue_sar\":5470000,\"bookings_count\":1560,\"avg_stay_days\":2.8}],\"items\":[{\"name\":\"جناح الملك\",\"revenue_sar\":3200000,\"bookings_count\":420,\"rating\":4.8},{\"name\":\"غرفة الريم\",\"revenue_sar\":2900000,\"bookings_count\":380,\"rating\":4.7},{\"name\":\"مركز المؤتمرات\",\"revenue_sar\":2100000,\"bookings_count\":230,\"rating\":4.6}]}"
+    },
+    {
+      "id": "syn_00556",
+      "language": "ar",
+      "source": "nebius_synthetic",
+      "category": "renewable energy & utilities",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": true,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "line_items[1].quantity",
+          "baseline": 150000,
+          "candidate": 1
+        },
+        {
+          "field": "line_items[1].unit_price",
+          "baseline": 1000,
+          "candidate": 150000
+        },
+        {
+          "field": "line_items[2].quantity",
+          "baseline": 180000,
+          "candidate": 1
+        },
+        {
+          "field": "line_items[2].unit_price",
+          "baseline": 15000,
+          "candidate": 180000
+        }
+      ],
+      "baseline_pred": "{\"invoice_number\":\"44332-2024-007\",\"issue_date\":\"2024-03-22\",\"vendor_name\":\"شركة الطاقة النظيفة القطرية، الدوحة\",\"buyer_name\":\"مؤسسة الكهرباء المستدامة، الدوحة\",\"currency\":\"QAR\",\"subtotal_amount\":680000,\"vat_amount\":102000,\"total_amount\":782000,\"line_items\":[{\"description\":\"تركيب ١٢ وحدة طاقة شمسية، ١٢ وحدة\",\"quantity\":12,\"unit_price\":35000,\"total_price\":420000},{\"description\":\"كابلات توصيل وتركيب\",\"quantity\":150000,\"unit_price\":1000,\"total_price\":150000},{\"description\":\"صيانة أولية لمدة ١٢ شهراً\",\"quantity\":180000,\"unit_price\":15000,\"total_price\":180000}],\"po_number\":null,\"notes\":\"تم التسليم في ٢٣ مارس ٢٠٢٤. يتم تسليم الفاتورة إلكترونياً.\"}",
+      "candidate_pred": "{\"invoice_number\":\"44332-2024-007\",\"issue_date\":\"2024-03-22\",\"vendor_name\":\"شركة الطاقة النظيفة القطرية، الدوحة\",\"buyer_name\":\"مؤسسة الكهرباء المستدامة، الدوحة\",\"currency\":\"QAR\",\"subtotal_amount\":680000,\"vat_amount\":102000,\"total_amount\":782000,\"line_items\":[{\"description\":\"تركيب ١٢ وحدة طاقة شمسية، ١٢ وحدة\",\"quantity\":12,\"unit_price\":35000,\"total_price\":420000},{\"description\":\"كابلات توصيل وتركيب\",\"quantity\":1,\"unit_price\":150000,\"total_price\":150000},{\"description\":\"صيانة أولية لمدة ١٢ شهراً\",\"quantity\":1,\"unit_price\":180000,\"total_price\":180000}],\"po_number\":null,\"notes\":\"تم التسليم في ٢٣ مارس ٢٠٢٤. يتم تسليم الفاتورة إلكترونياً.\"}"
+    }
+  ]
+}

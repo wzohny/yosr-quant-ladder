@@ -1,0 +1,14 @@
+{
+  "level": "Q4_K_M",
+  "id": "liquidai_test_108",
+  "language": "en",
+  "field_diffs": [
+    {
+      "field": "arrival_airport",
+      "baseline": "CNS",
+      "candidate": "BNE"
+    }
+  ],
+  "baseline_pred": "{\"booking_reference\":\"Q7X4P2\",\"passengers\":[{\"name\":\"Maya Ainsworth\",\"ticket_number\":\"081-2345678901\"}],\"airline\":\"Dunewren Air\",\"flight_number\":\"DN218\",\"departure_airport\":\"MEL\",\"arrival_airport\":\"CNS\",\"departure_date\":\"2023-01-20\",\"departure_time\":\"07:05\",\"return_date\":\"2023-02-12\",\"cabin_class\":\"economy\",\"checked_bags\":1,\"total_price\":286.4,\"currency\":\"AUD\"}",
+  "candidate_pred": "{\"booking_reference\":\"Q7X4P2\",\"passengers\":[{\"name\":\"Maya Ainsworth\",\"ticket_number\":\"081-2345678901\"}],\"airline\":\"Dunewren Air\",\"flight_number\":\"DN218\",\"departure_airport\":\"MEL\",\"arrival_airport\":\"BNE\",\"departure_date\":\"2023-01-20\",\"departure_time\":\"07:05\",\"return_date\":\"2023-02-12\",\"cabin_class\":\"economy\",\"checked_bags\":1,\"total_price\":286.4,\"currency\":\"AUD\"}"
+}

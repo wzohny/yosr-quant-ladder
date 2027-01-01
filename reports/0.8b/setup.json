@@ -1,0 +1,24 @@
+{
+  "hardware": "Apple iMac, Apple M4, 24 GB unified memory, macOS 27.2.1",
+  "llama_cpp_runtime": "Homebrew llama.cpp 1.1.1, build 12977, commit 1579b0254 (llama-server, llama-quantize, llama-perplexity)",
+  "llama_cpp_convert": "source checkout used for convert_hf_to_gguf.py, commit 2836c22f36f803f83b7bf6804f52f3d8ace96562",
+  "published_gguf_export_llama_cpp": "b3c478156041f545dc4f36a036e1a283ccac62b2, converted to F16 then quantized",
+  "base_model": "Qwen/Qwen3.5-0.8B",
+  "base_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "lora": "yosr-json-extract-0.8b release/v1/adapter, r=32, alpha=64, merged with PEFT into the base loaded as AutoModelForImageTextToText in bfloat16",
+  "bf16_gguf": "convert_hf_to_gguf.py --outtype bf16 on the merged model; Q8_0, Q6_K, Q5_K_M, Q4_K_M, Q3_K_M, Q2_K quantized from that BF16 GGUF",
+  "decoding": "greedy, temperature 0, top_k 1, seed 42, threads 8, batch size 512, parallel slots 4, ctx 8192 per slot, max tokens 2048, n_gpu_layers 99, llama-server on 127.0.0.1",
+  "prompt": "system prompt, user message from the eval row (Schema + compact JSON, Document + text), assistant prefix with empty think block",
+  "eval": "heldout_eval.jsonl, 574 rows",
+  "scorer": "yosr-json-kit 0.1.0",
+  "perplexity_corpus": "first 40 held-out eval documents joined by blank lines, ppl_sample.txt, 67627 bytes, 1186 lines, llama-perplexity ctx 512, 16 chunks",
+  "smoke_ids": [
+    "liquidai_test_1",
+    "liquidai_test_49",
+    "syn_00591",
+    "syn_01179",
+    "syn_00205",
+    "syn_00723"
+  ],
+  "wllama": "wllama 4.1.0 in headless Chromium, 5 threads requested, same Q4_K_M file as the native Q4_K_M level"
+}

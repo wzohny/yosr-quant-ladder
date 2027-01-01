@@ -1,0 +1,362 @@
+{
+  "total_rows": 574,
+  "text_changed": 11,
+  "semantic_changed": 8,
+  "exact_regressed": 1,
+  "exact_improved": 2,
+  "net_exact_delta": 1,
+  "schema_regressed": 0,
+  "schema_improved": 1,
+  "json_regressed": 0,
+  "json_improved": 0,
+  "changed_rows": [
+    {
+      "id": "liquidai_test_322",
+      "language": "en",
+      "source": "liquidai_test",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": true,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "total",
+          "baseline": 1452.5,
+          "candidate": 1472.5
+        }
+      ],
+      "baseline_pred": "{\"store_name\":\"OrbitFuel Highway Services\",\"purchase_date\":\"2023-04-18\",\"purchase_time\":null,\"items\":[{\"name\":\"Petrol (Regular)\",\"quantity\":12.5,\"price\":1312.5},{\"name\":\"Aloo Bhujia 200g\",\"quantity\":1,\"price\":65},{\"name\":\"Chilled Water 1L\",\"quantity\":2,\"price\":40},{\"name\":\"Instant Noodle Cup\",\"quantity\":1,\"price\":55}],\"total\":1452.5,\"currency\":\"INR\",\"payment_method\":\"mobile_payment\"}",
+      "candidate_pred": "{\"store_name\":\"OrbitFuel Highway Services\",\"purchase_date\":\"2023-04-18\",\"purchase_time\":null,\"items\":[{\"name\":\"Petrol (Regular)\",\"quantity\":12.5,\"price\":1312.5},{\"name\":\"Aloo Bhujia 200g\",\"quantity\":1,\"price\":65},{\"name\":\"Chilled Water 1L\",\"quantity\":2,\"price\":40},{\"name\":\"Instant Noodle Cup\",\"quantity\":1,\"price\":55}],\"total\":1472.5,\"currency\":\"INR\",\"payment_method\":\"mobile_payment\"}"
+    },
+    {
+      "id": "liquidai_test_unseen_3",
+      "language": "en",
+      "source": "liquidai_test_unseen",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": true,
+      "baseline_schema": false,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "other_parties",
+          "baseline": null,
+          "candidate": []
+        }
+      ],
+      "baseline_pred": "{\"report_number\":\"GCL-INC-2024-0087\",\"accident_date\":\"2024-03-29\",\"accident_time\":\"09:45\",\"location\":\"Corner of Bourke Street and Exhibition Street, Melbourne VIC 3000\",\"reporting_driver\":\"Marcus Renshaw\",\"reporting_vehicle_plate\":null,\"other_parties\":null,\"injuries\":true,\"police_attended\":true,\"estimated_damage\":1850}",
+      "candidate_pred": "{\"report_number\":\"GCL-INC-2024-0087\",\"accident_date\":\"2024-03-29\",\"accident_time\":\"09:45\",\"location\":\"Corner of Bourke Street and Exhibition Street, Melbourne VIC 3000\",\"reporting_driver\":\"Marcus Renshaw\",\"reporting_vehicle_plate\":null,\"other_parties\":[],\"injuries\":true,\"police_attended\":true,\"estimated_damage\":1850}"
+    },
+    {
+      "id": "liquidai_test_unseen_80",
+      "language": "en",
+      "source": "liquidai_test_unseen",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": false,
+      "baseline_exact": true,
+      "candidate_exact": true,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "previous_price",
+          "baseline": 38.0,
+          "candidate": 38
+        }
+      ],
+      "baseline_pred": "{\"service_name\":\"Ivoryledger Business Suite\",\"customer_name\":\"Amara Okafor\",\"plan\":\"Small Business Monthly\",\"renewal_date\":\"2025-10-14\",\"previous_price\":38.0,\"currency\":\"GBP\",\"billing_cycle\":\"monthly\",\"payment_card_last4\":\"4816\",\"cancel_by_date\":\"2025-09-24\"}",
+      "candidate_pred": "{\"service_name\":\"Ivoryledger Business Suite\",\"customer_name\":\"Amara Okafor\",\"plan\":\"Small Business Monthly\",\"renewal_date\":\"2025-10-14\",\"previous_price\":38,\"currency\":\"GBP\",\"billing_cycle\":\"monthly\",\"payment_card_last4\":\"4816\",\"cancel_by_date\":\"2025-09-24\"}"
+    },
+    {
+      "id": "liquidai_test_unseen_114",
+      "language": "en",
+      "source": "liquidai_test_unseen",
+      "category": "general",
+      "text_changed": true,
+      "semantic_changed": false,
+      "baseline_exact": false,
+      "candidate_exact": false,
+      "baseline_schema": false,
+      "candidate_schema": false,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "tuition_fee",
+          "baseline": 1450.0,
+          "candidate": 1450
+        }
+      ],
+      "baseline_pred": "{\"student_name\":\"Niamh Lynch\",\"course_code\":\"PAX-P2-26\",\"start_date\":\"2026-03-16\",\"end_date\":\"2026-05-18\",\"schedule\":\"Mondays 18:30-21:00\",\"instructor\":\"Aoife Brennan\",\"tuition_fee\":1450.0,\"currency\":\"EUR\",\"delivery_mode\":\"in_person or online\"}",
+      "candidate_pred": "{\"student_name\":\"Niamh Lynch\",\"course_code\":\"PAX-P2-26\",\"start_date\":\"2026-03-16\",\"end_date\":\"2026-05-18\",\"schedule\":\"Mondays 18:30-21:00\",\"instructor\":\"Aoife Brennan\",\"tuition_fee\":1450,\"currency\":\"EUR\",\"delivery_mode\":\"in_person or online\"}"
+    },
+    {
+      "id": "syn_00617",
+      "language": "ar",
+      "source": "nebius_synthetic",
+      "category": "automotive fleet leasing",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "line_items[0].description",
+          "baseline": "سيارة كيا سول 2023",
+          "candidate": "سيارة كيا سول 2023، 12 شهرًا، 15,000 كم شهريًا"
+        }
+      ],
+      "baseline_pred": "{\"invoice_number\":\"INV-2024-0873\",\"issue_date\":\"2024-01-12\",\"vendor_name\":\"شركة تَنْمِيَة للسيارات المُستأجرة - أبوظبي\",\"buyer_name\":\"شركة أبوظبي للنقل العام\",\"currency\":\"SAR\",\"subtotal_amount\":123450,\"vat_amount\":18517.5,\"total_amount\":141967.5,\"line_items\":[{\"description\":\"سيارة كيا سول 2023\",\"quantity\":1,\"unit_price\":10287.5,\"total_price\":10287.5},{\"description\":\"صيانة دورية شاملة\",\"quantity\":12,\"unit_price\":1200,\"total_price\":14400},{\"description\":\"تأمين شامل\",\"quantity\":12,\"unit_price\":13000,\"total_price\":13000}],\"po_number\":\"PO-2024-0088\",\"notes\":null}",
+      "candidate_pred": "{\"invoice_number\":\"INV-2024-0873\",\"issue_date\":\"2024-01-12\",\"vendor_name\":\"شركة تَنْمِيَة للسيارات المُستأجرة - أبوظبي\",\"buyer_name\":\"شركة أبوظبي للنقل العام\",\"currency\":\"SAR\",\"subtotal_amount\":123450,\"vat_amount\":18517.5,\"total_amount\":141967.5,\"line_items\":[{\"description\":\"سيارة كيا سول 2023، 12 شهرًا، 15,000 كم شهريًا\",\"quantity\":1,\"unit_price\":10287.5,\"total_price\":10287.5},{\"description\":\"صيانة دورية شاملة\",\"quantity\":12,\"unit_price\":1200,\"total_price\":14400},{\"description\":\"تأمين شامل\",\"quantity\":12,\"unit_price\":13000,\"total_price\":13000}],\"po_number\":\"PO-2024-0088\",\"notes\":null}"
+    },
+    {
+      "id": "syn_00455",
+      "language": "ar",
+      "source": "nebius_synthetic",
+      "category": "real estate & property management",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "action_items[0].due_date",
+          "baseline": "2024-11-20",
+          "candidate": "2024-11-21"
+        },
+        {
+          "field": "action_items[1].due_date",
+          "baseline": "2024-11-25",
+          "candidate": "2024-11-28"
+        },
+        {
+          "field": "action_items[2].due_date",
+          "baseline": "2024-11-10",
+          "candidate": "2024-11-15"
+        }
+      ],
+      "baseline_pred": "{\"meeting_title\":\"اجتماع تقييم أداء مشاريع التأجير في برج الإمارات\",\"meeting_date\":\"2024-11-14\",\"facilitator\":\"لينا خالد\",\"attendees\":[\"سعيد محمد\",\"نورا علي\",\"مهند عبد الرحمن\",\"لينا خالد\",\"ياسمين فهد\"],\"decisions\":[\"الموافقة على تجديد العقود لجميع الوحدات السكنية في الطابق ١٥.\",\"تعيين لجنة خاصة لمراجعة عقود التأجير الجديدة.\",\"تقليل المدة الزمنية لمعالجة طلبات التأجير من ١٤ يومًا إلى ٧ أيام.\"],\"action_items\":[{\"task\":\"مراجعة العقود الجديدة\",\"owner\":\"مهند عبد الرحمن\",\"due_date\":\"2024-11-20\"},{\"task\":\"إعداد تقرير عن أداء الإدارة التشغيلية\",\"owner\":\"ياسمين فهد\",\"due_date\":\"2024-11-25\"},{\"task\":\"إرسال تذكير للعملاء بخصوص التحديثات\",\"owner\":\"سعيد محمد\",\"due_date\":\"2024-11-10\"}],\"next_meeting_date\":\"2024-11-22\"}",
+      "candidate_pred": "{\"meeting_title\":\"اجتماع تقييم أداء مشاريع التأجير في برج الإمارات\",\"meeting_date\":\"2024-11-14\",\"facilitator\":\"لينا خالد\",\"attendees\":[\"سعيد محمد\",\"نورا علي\",\"مهند عبد الرحمن\",\"لينا خالد\",\"ياسمين فهد\"],\"decisions\":[\"الموافقة على تجديد العقود لجميع الوحدات السكنية في الطابق ١٥.\",\"تعيين لجنة خاصة لمراجعة عقود التأجير الجديدة.\",\"تقليل المدة الزمنية لمعالجة طلبات التأجير من ١٤ يومًا إلى ٧ أيام.\"],\"action_items\":[{\"task\":\"مراجعة العقود الجديدة\",\"owner\":\"مهند عبد الرحمن\",\"due_date\":\"2024-11-21\"},{\"task\":\"إعداد تقرير عن أداء الإدارة التشغيلية\",\"owner\":\"ياسمين فهد\",\"due_date\":\"2024-11-28\"},{\"task\":\"إرسال تذكير للعملاء بخصوص التحديثات\",\"owner\":\"سعيد محمد\",\"due_date\":\"2024-11-15\"}],\"next_meeting_date\":\"2024-11-22\"}"
+    },
+    {
+      "id": "syn_00810",
+      "language": "mixed",
+      "source": "nebius_synthetic",
+      "category": "telecom & ISP billing",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "tasks[3].due_date",
+          "baseline": "2024-12-16",
+          "candidate": "2024-12-17"
+        },
+        {
+          "field": "tasks[4].due_date",
+          "baseline": "2024-12-17",
+          "candidate": "2024-12-18"
+        }
+      ],
+      "baseline_pred": "{\"board_name\":\"لوحة متابعة حزم التحديثات لشبكة الإنترنت في دبي\",\"tasks\":[{\"title\":\"ترقية معدات الـOLT في منطقة البرشاء\",\"status\":\"in_progress\",\"priority\":\"high\",\"owner\":\"أحمد سعيد\",\"due_date\":\"2024-12-14\"},{\"title\":\"مراجعة تقارير الأعطال اليومية\",\"status\":\"review\",\"priority\":\"low\",\"owner\":null,\"due_date\":\"2024-12-15\"},{\"title\":\"إرسال تقرير الأداء الشهري\",\"status\":\"done\",\"priority\":\"low\",\"owner\":\"لطيفة علي\",\"due_date\":\"2024-12-14\"},{\"title\":\"تحليل تقارير الاستخدام في منطقة الميناء\",\"status\":\"in_progress\",\"priority\":\"critical\",\"owner\":\"محمد خلف\",\"due_date\":\"2024-12-16\"},{\"title\":\"تحديث نظام المراقبة في مركز البيانات\",\"status\":\"todo\",\"priority\":\"high\",\"owner\":\"نورا خالد\",\"due_date\":\"2024-12-17\"}]}",
+      "candidate_pred": "{\"board_name\":\"لوحة متابعة حزم التحديثات لشبكة الإنترنت في دبي\",\"tasks\":[{\"title\":\"ترقية معدات الـOLT في منطقة البرشاء\",\"status\":\"in_progress\",\"priority\":\"high\",\"owner\":\"أحمد سعيد\",\"due_date\":\"2024-12-14\"},{\"title\":\"مراجعة تقارير الأعطال اليومية\",\"status\":\"review\",\"priority\":\"low\",\"owner\":null,\"due_date\":\"2024-12-15\"},{\"title\":\"إرسال تقرير الأداء الشهري\",\"status\":\"done\",\"priority\":\"low\",\"owner\":\"لطيفة علي\",\"due_date\":\"2024-12-14\"},{\"title\":\"تحليل تقارير الاستخدام في منطقة الميناء\",\"status\":\"in_progress\",\"priority\":\"critical\",\"owner\":\"محمد خلف\",\"due_date\":\"2024-12-17\"},{\"title\":\"تحديث نظام المراقبة في مركز البيانات\",\"status\":\"todo\",\"priority\":\"high\",\"owner\":\"نورا خالد\",\"due_date\":\"2024-12-18\"}]}"
+    },
+    {
+      "id": "syn_00328",
+      "language": "mixed",
+      "source": "nebius_synthetic",
+      "category": "real estate & property management",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": false,
+      "baseline_schema": false,
+      "candidate_schema": false,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "line_items[0].description",
+          "baseline": "وحدة سكنية - الكمية: ١ - السعر بالوحدة: 142800 - المجموع: 142800",
+          "candidate": "وحدة سكنية - الكمية: ١ - السعر بالوحدة: ١٤٢,٨٠٠ - المجموع: ١٤٢,٨٠٠"
+        },
+        {
+          "field": "line_items[1].description",
+          "baseline": "خدمة إدارة عقارية (١٢ شهرًا) - الكمية: ١٢ - السعر بالوحدة: 1000 - المجموع: 12000",
+          "candidate": "خدمة إدارة عقارية (١٢ شهرًا) - الكمية: ١٢ - السعر بالوحدة: ١,٠٠٠ - المجموع: ١٢,٠٠٠"
+        }
+      ],
+      "baseline_pred": "{\"invoice_number\":\"INV-2024-0889\",\"issue_date\":\"2024-01-10\",\"vendor_name\":\"شركة عقارات الخليج ليميتيد، مانامه\",\"buyer_name\":\"مكتب المهندس خالد السبتي، مبنى ١٢، شارع الملك فهد، المنامة\",\"currency\":\"SAR\",\"subtotal_amount\":154800,\"vat_amount\":21420,\"total_amount\":176220,\"line_items\":[{\"description\":\"وحدة سكنية - الكمية: ١ - السعر بالوحدة: 142800 - المجموع: 142800\"},{\"description\":\"خدمة إدارة عقارية (١٢ شهرًا) - الكمية: ١٢ - السعر بالوحدة: 1000 - المجموع: 12000\"}],\"po_number\":\"PO-7732\",\"notes\":\"تم تأجيل الدفع إلى ٣٠ ربيع الآخر ١٤٤٦هـ.\"}",
+      "candidate_pred": "{\"invoice_number\":\"INV-2024-0889\",\"issue_date\":\"2024-01-10\",\"vendor_name\":\"شركة عقارات الخليج ليميتيد، مانامه\",\"buyer_name\":\"مكتب المهندس خالد السبتي، مبنى ١٢، شارع الملك فهد، المنامة\",\"currency\":\"SAR\",\"subtotal_amount\":154800,\"vat_amount\":21420,\"total_amount\":176220,\"line_items\":[{\"description\":\"وحدة سكنية - الكمية: ١ - السعر بالوحدة: ١٤٢,٨٠٠ - المجموع: ١٤٢,٨٠٠\"},{\"description\":\"خدمة إدارة عقارية (١٢ شهرًا) - الكمية: ١٢ - السعر بالوحدة: ١,٠٠٠ - المجموع: ١٢,٠٠٠\"}],\"po_number\":\"PO-7732\",\"notes\":\"تم تأجيل الدفع إلى ٣٠ ربيع الآخر ١٤٤٦هـ.\"}"
+    },
+    {
+      "id": "syn_00403",
+      "language": "ar",
+      "source": "nebius_synthetic",
+      "category": "fintech & payments",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": false,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "flows[0].source",
+          "baseline": "الميزانية التسويقية",
+          "candidate": "ميزانية التسويق"
+        },
+        {
+          "field": "flows[1].target",
+          "baseline": "شراكات الدفع المحلي",
+          "candidate": "شراكات مع 12 مزود خدمة دفع محلي"
+        },
+        {
+          "field": "flows[2].source",
+          "baseline": "شراكات الدفع المحلي",
+          "candidate": "شراكات مع 12 مزود خدمة دفع محلي"
+        },
+        {
+          "field": "flows[2].target",
+          "baseline": "تطوير واجهة المستخدم",
+          "candidate": "تطوير واجهة المستخدم في التطبيق"
+        },
+        {
+          "field": "flows[3].source",
+          "baseline": "تطوير واجهة المستخدم",
+          "candidate": "تطوير واجهة المستخدم في التطبيق"
+        },
+        {
+          "field": "flows[3].target",
+          "baseline": "تحسين البنية التحتية",
+          "candidate": "تحسين البنية التحتية للنظام"
+        },
+        {
+          "field": "flows[4].source",
+          "baseline": "تحسين البنية التحتية",
+          "candidate": "تحسين البنية التحتية للنظام"
+        },
+        {
+          "field": "flows[5].target",
+          "baseline": "تدريب الدعم الفني",
+          "candidate": "التدريب على الدعم الفني"
+        }
+      ],
+      "baseline_pred": "{\"funnel_name\":\"تدفق الميزانية الموزونة - Q1 2024\",\"flows\":[{\"source\":\"الميزانية التسويقية\",\"target\":\"الحملات الرقمية\",\"value\":1500000},{\"source\":\"الحملات الرقمية\",\"target\":\"شراكات الدفع المحلي\",\"value\":750000},{\"source\":\"شراكات الدفع المحلي\",\"target\":\"تطوير واجهة المستخدم\",\"value\":300000},{\"source\":\"تطوير واجهة المستخدم\",\"target\":\"تحسين البنية التحتية\",\"value\":450000},{\"source\":\"تحسين البنية التحتية\",\"target\":\"اختبارات الأمان والامتثال\",\"value\":180000},{\"source\":\"اختبارات الأمان والامتثال\",\"target\":\"تدريب الدعم الفني\",\"value\":120000}]}",
+      "candidate_pred": "{\"funnel_name\":\"تدفق الميزانية الموزونة - Q1 2024\",\"flows\":[{\"source\":\"ميزانية التسويق\",\"target\":\"الحملات الرقمية\",\"value\":1500000},{\"source\":\"الحملات الرقمية\",\"target\":\"شراكات مع 12 مزود خدمة دفع محلي\",\"value\":750000},{\"source\":\"شراكات مع 12 مزود خدمة دفع محلي\",\"target\":\"تطوير واجهة المستخدم في التطبيق\",\"value\":300000},{\"source\":\"تطوير واجهة المستخدم في التطبيق\",\"target\":\"تحسين البنية التحتية للنظام\",\"value\":450000},{\"source\":\"تحسين البنية التحتية للنظام\",\"target\":\"اختبارات الأمان والامتثال\",\"value\":180000},{\"source\":\"اختبارات الأمان والامتثال\",\"target\":\"التدريب على الدعم الفني\",\"value\":120000}]}"
+    },
+    {
+      "id": "syn_00688",
+      "language": "en",
+      "source": "nebius_synthetic",
+      "category": "telecom & ISP billing",
+      "text_changed": true,
+      "semantic_changed": true,
+      "baseline_exact": false,
+      "candidate_exact": true,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "attachments[0]",
+          "baseline": "copy of employment contract",
+          "candidate": "Copy of employment contract"
+        },
+        {
+          "field": "attachments[1]",
+          "baseline": "pay slip for January 2024",
+          "candidate": "Pay slip for January 2024"
+        },
+        {
+          "field": "attachments[2]",
+          "baseline": "company ID card",
+          "candidate": "Company ID card"
+        }
+      ],
+      "baseline_pred": "{\"employee_name\":\"Mohammed Ali AlShehri\",\"employee_id\":\"JED-2023-8847\",\"role_title\":\"Senior Network Engineer\",\"department\":\"IT Infrastructure\",\"start_date\":\"2021-03-15\",\"monthly_salary_sar\":22500,\"allowances_sar\":3200,\"manager_name\":\"Fatima Al-Mutairi\",\"attachments\":[\"copy of employment contract\",\"pay slip for January 2024\",\"company ID card\"]}",
+      "candidate_pred": "{\"employee_name\":\"Mohammed Ali AlShehri\",\"employee_id\":\"JED-2023-8847\",\"role_title\":\"Senior Network Engineer\",\"department\":\"IT Infrastructure\",\"start_date\":\"2021-03-15\",\"monthly_salary_sar\":22500,\"allowances_sar\":3200,\"manager_name\":\"Fatima Al-Mutairi\",\"attachments\":[\"Copy of employment contract\",\"Pay slip for January 2024\",\"Company ID card\"]}"
+    },
+    {
+      "id": "syn_00653",
+      "language": "mixed",
+      "source": "nebius_synthetic",
+      "category": "GCC retail & e-commerce",
+      "text_changed": true,
+      "semantic_changed": false,
+      "baseline_exact": true,
+      "candidate_exact": true,
+      "baseline_schema": true,
+      "candidate_schema": true,
+      "baseline_json": true,
+      "candidate_json": true,
+      "field_diffs": [
+        {
+          "field": "line_items[0].total_price",
+          "baseline": 2500.0,
+          "candidate": 2500
+        },
+        {
+          "field": "line_items[0].unit_price",
+          "baseline": 1250.0,
+          "candidate": 1250
+        },
+        {
+          "field": "line_items[1].total_price",
+          "baseline": 1300.0,
+          "candidate": 1300
+        },
+        {
+          "field": "line_items[1].unit_price",
+          "baseline": 1300.0,
+          "candidate": 1300
+        },
+        {
+          "field": "line_items[2].total_price",
+          "baseline": 435.0,
+          "candidate": 435
+        },
+        {
+          "field": "line_items[2].unit_price",
+          "baseline": 145.0,
+          "candidate": 145
+        },
+        {
+          "field": "subtotal_amount",
+          "baseline": 4235.0,
+          "candidate": 4235
+        }
+      ],
+      "baseline_pred": "{\"invoice_number\":\"INV-2024-ABD-789\",\"issue_date\":\"2024-04-22\",\"vendor_name\":\"شركة أوراكل أبوظبي لتقنية المعلومات\",\"buyer_name\":\"مخازن جودة الإمارات – فرع أبوظبي\",\"currency\":\"AED\",\"subtotal_amount\":4235.0,\"vat_amount\":211.75,\"total_amount\":4446.75,\"line_items\":[{\"sku\":\"LPT-003\",\"description\":\"لابتوب Lenovo IdeaPad 5 15.6 بوصة\",\"quantity\":2,\"unit_price\":1250.0,\"total_price\":2500.0},{\"sku\":\"MON-101\",\"description\":\"شاشة LED 27 بوصة 4K\",\"quantity\":1,\"unit_price\":1300.0,\"total_price\":1300.0},{\"sku\":\"KB-205\",\"description\":\"لوحة مفاتيح ميكانيكية RGB\",\"quantity\":3,\"unit_price\":145.0,\"total_price\":435.0}],\"po_number\":\"PO-88765\",\"notes\":\"الشحن تم عبر شركة ديليفريكس – تم التسليم في ٢٤ أبريل ٢٠٢٤\"}",
+      "candidate_pred": "{\"invoice_number\":\"INV-2024-ABD-789\",\"issue_date\":\"2024-04-22\",\"vendor_name\":\"شركة أوراكل أبوظبي لتقنية المعلومات\",\"buyer_name\":\"مخازن جودة الإمارات – فرع أبوظبي\",\"currency\":\"AED\",\"subtotal_amount\":4235,\"vat_amount\":211.75,\"total_amount\":4446.75,\"line_items\":[{\"sku\":\"LPT-003\",\"description\":\"لابتوب Lenovo IdeaPad 5 15.6 بوصة\",\"quantity\":2,\"unit_price\":1250,\"total_price\":2500},{\"sku\":\"MON-101\",\"description\":\"شاشة LED 27 بوصة 4K\",\"quantity\":1,\"unit_price\":1300,\"total_price\":1300},{\"sku\":\"KB-205\",\"description\":\"لوحة مفاتيح ميكانيكية RGB\",\"quantity\":3,\"unit_price\":145,\"total_price\":435}],\"po_number\":\"PO-88765\",\"notes\":\"الشحن تم عبر شركة ديليفريكس – تم التسليم في ٢٤ أبريل ٢٠٢٤\"}"
+    }
+  ]
+}
