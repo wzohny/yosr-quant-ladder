@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "yosr-quant-ladder"
+version = "0.1.0"
+description = "Run the same eval across GGUF quantization levels with llama.cpp and see where quality holds and where it breaks."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Wael Zohny" }]
+requires-python = ">=3.10"
+keywords = ["quantization", "gguf", "llama-cpp", "llm-evaluation", "structured-output", "json", "yosr-ai"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+json-kit = ["yosr-json-kit>=0.1.0"]
+all = ["yosr-json-kit>=0.1.0"]
+test = ["pytest>=8", "yosr-json-kit>=0.1.0"]
+
+[project.scripts]
+yosr-quant-ladder = "yosr_quant_ladder.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/wzohny/yosr-quant-ladder"
+"Hugging Face" = "https://huggingface.co/YosrAI"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src",
+  "/tests",
+  "/reports",
+  "/README.md",
+  "/CHANGELOG.md",
+  "/SECURITY.md",
+  "/LICENSE",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
