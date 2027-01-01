@@ -78,10 +78,6 @@ The default template `qwen35-nothink` builds:
 
 `reports/0.8b/` has the Yosr JSON Extractor 0.8B ladder on the 574-row held-out eval: BF16, Q8_0, Q6_K, Q5_K_M, Q4_K_M, Q3_K_M, and Q2_K, a Q4_K_M repeat, and a wllama browser comparison. Model weights are not included.
 
-## License
-
-Apache-2.0
-
 ## Results
 
 Reference run: Yosr JSON Extractor 0.8B ([YosrAI/yosr-json-extract-qwen3.5-0.8b](https://huggingface.co/YosrAI/yosr-json-extract-qwen3.5-0.8b)) on its frozen 574-row held-out eval, scored with [yosr-json-kit](https://pypi.org/project/yosr-json-kit/), llama.cpp greedy decoding on an Apple M4. Baseline is BF16.
@@ -105,3 +101,6 @@ What it shows:
 
 Full reports, per-slice and per-field breakdowns, and example diffs are in [`reports/0.8b/`](https://github.com/wzohny/yosr-quant-ladder/tree/main/reports/0.8b).
 
+## License
+
+Apache-2.0
