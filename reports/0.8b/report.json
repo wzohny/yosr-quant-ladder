@@ -327,6 +327,19 @@
       "schema_improved": 0,
       "json_regressed": 0,
       "json_improved": 0
+    },
+    "wllama Q4_K_M vs native Q4_K_M": {
+      "total_rows": 574,
+      "text_changed": 42,
+      "semantic_changed": 37,
+      "exact_regressed": 6,
+      "exact_improved": 5,
+      "net_exact_delta": -1,
+      "schema_regressed": 0,
+      "schema_improved": 2,
+      "json_regressed": 0,
+      "json_improved": 1,
+      "lease_invoice_syn_00591_changed": false
     }
   }
 }

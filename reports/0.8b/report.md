@@ -27,3 +27,4 @@
 - **Modal BF16 LoRA vs GGUF BF16:** 11 text-changed rows (8 semantic), exact -1 / +2.
 - **Published Q4_K_M vs rebuilt Q4_K_M:** 14 text-changed rows (11 semantic), exact -4 / +3.
 - **Published Q8_0 vs rebuilt Q8_0:** 0 text-changed rows (0 semantic), exact -0 / +0.
+- **wllama Q4_K_M vs native Q4_K_M:** 42 text-changed rows (37 semantic), exact -6 / +5.
