@@ -84,4 +84,24 @@ Apache-2.0
 
 ## Results
 
-Placeholder. The Yosr JSON Extractor 0.8B reference run is still finishing. When it lands, this section will summarize `reports/0.8b/report.md`: quality, file size, speed, rows changed versus BF16, perplexity, and the 6-prompt smoke test for each level.
+Reference run: Yosr JSON Extractor 0.8B ([YosrAI/yosr-json-extract-qwen3.5-0.8b](https://huggingface.co/YosrAI/yosr-json-extract-qwen3.5-0.8b)) on its frozen 574-row held-out eval, scored with [yosr-json-kit](https://pypi.org/project/yosr-json-kit/), llama.cpp greedy decoding on an Apple M4. Baseline is BF16.
+
+| Level | Size (MB) | JSON valid | Schema valid | Exact match | Field F1 | Rows changed vs BF16 (semantic) | Perplexity | Smoke (6 prompts) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| BF16 | 1447 | 100.00% | 99.13% | 68.47% | 94.57% | 0 | 16.29 | 6/6 |
+| Q8_0 | 774 | 100.00% | 99.13% | 68.47% | 94.61% | 10 | 16.26 | 6/6 |
+| Q6_K | 601 | 100.00% | 99.13% | 68.82% | 94.50% | 32 | 16.39 | 6/6 |
+| Q5_K_M | 554 | 100.00% | 99.13% | 67.42% | 94.38% | 54 | 16.82 | 6/6 |
+| Q4_K_M | 510 | 99.83% | 97.56% | 64.81% | 93.69% | 99 | 17.09 | 5/6 |
+| Q3_K_M | 450 | 99.13% | 95.30% | 54.88% | 91.65% | 195 | 20.82 | 4/6 |
+| Q2_K | 411 | 10.80% | 0.52% | 0.00% | 3.53% | 574 | 92.15 | 0/6 |
+
+What it shows:
+
+- Q8_0 matches BF16 at about half the size, and Q6_K is within noise (5 rows lost, 7 gained on exact match).
+- Q4_K_M costs 3.7 points of exact match; Q3_K_M costs 13.6.
+- JSON validity stays above 99% down to Q3_K_M, perplexity moves about 5% at Q4_K_M, and a 6-prompt smoke test stays perfect through Q5_K_M. None of them shows the drop that exact match shows.
+- Repeating Q4_K_M changed 0 of 574 rows, so the differences are not run-to-run noise.
+
+Full reports, per-slice and per-field breakdowns, and example diffs are in [`reports/0.8b/`](https://github.com/wzohny/yosr-quant-ladder/tree/main/reports/0.8b).
+
